@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab Access Verification</string>
+    <string name="hint_student_number">e.g. 202232773</string>
+    <string name="button_verify">VERIFY</string>
+    <string name="status_granted">ACCESS GRANTED</string>
+    <string name="status_denied">ACCESS DENIED</string>
+    <string name="error_empty">Please enter a student number.</string>
+    <string name="error_too_short">Student number is too short.</string>
+</resources>
